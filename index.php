@@ -5,26 +5,15 @@ ini_set('display_errors', 1);
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rey's Resume</title>
 
-     <title>Rey's Resume</title>
+    <!-- CSS Manual -->
+    <link rel="stylesheet" href="style.css">
 
-     <meta charset="UTF-8">
-     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-     <meta name="description" content="">
-     <meta name="keywords" content="">
-     <meta name="author" content="Tooplate">
-     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-     <link rel="stylesheet" href="css/bootstrap.min.css">
-     <link rel="stylesheet" href="css/all.min.css">
-     <link rel="stylesheet" href="css/owl.carousel.min.css">
-     <link rel="stylesheet" href="css/owl.theme.default.min.css">
-
-     <!-- MAIN CSS -->
-     <link rel="stylesheet" href="css/tooplate-ben-resume-style.css">
-
-</head>
+    </head>
 
 <body data-spy="scroll" data-target="#navbarNav" data-offset="50">
 
@@ -200,10 +189,7 @@ ini_set('display_errors', 1);
       </div>
     </section>
      <!-- SCRIPTS -->
-     <script src="js/jquery.min.js"></script>
-     <script src="js/bootstrap.min.js"></script>
-     <script src="js/smoothscroll.js"></script>
-     <script src="js/owl.carousel.min.js"></script>
+
      <script src="js/custom.js"></script>
 
 </body>
